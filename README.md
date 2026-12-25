@@ -1,4 +1,4 @@
-# Vehicle Listing Review API
+# Vehicle Listing API
 
 A Flask backend for submitting vehicle listings and checking their review status. The API returns a listing ID as soon as it stores the submission and queues it for review. A separate Python worker checks whether the photo shows a vehicle and emails the seller the result. The project was developed for a cloud computing course.
 
